@@ -1,0 +1,26 @@
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\bin\Debug\net8.0-windows\Sistema Propuesto.exe
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\bin\Debug\net8.0-windows\Sistema Propuesto.deps.json
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\bin\Debug\net8.0-windows\Sistema Propuesto.runtimeconfig.json
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\bin\Debug\net8.0-windows\Sistema Propuesto.dll
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\bin\Debug\net8.0-windows\Sistema Propuesto.pdb
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.csproj.GenerateResource.cache
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.AssemblyInfoInputs.cache
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.AssemblyInfo.cs
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.csproj.CoreCompileInputs.cache
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.dll
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\refint\Sistema Propuesto.dll
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.pdb
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.genruntimeconfig.cache
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\ref\Sistema Propuesto.dll
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.InicioSesión.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.MenuPrincipal.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.Properties.Resources.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.Pacientes.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.Citas.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.Reportes.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.Facturacion.resources
+C:\Users\malpa\source\repos\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema_Propuesto.Historial.resources
+C:\Users\miria\Desktop\Sistema Propuesto1\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.dll
+C:\Users\miria\Desktop\Sistema Propuesto1\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\refint\Sistema Propuesto.dll
+C:\Users\miria\Desktop\Sistema Propuesto1\Sistema Propuesto\Sistema Propuesto\obj\Debug\net8.0-windows\Sistema Propuesto.pdb
